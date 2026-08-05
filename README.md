@@ -1,6 +1,6 @@
 # jk-mcp-usls
 
-MCP server that gives Claude live access to Major League Soccer data — teams, matches, standings, rosters, and schedule-strength analytics — via the ESPN public API.
+MCP server that gives Claude live access to USL Super League data — teams, matches, standings, rosters, and schedule-strength analytics — via the ESPN public API.
 
 [![CI](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/ci.yml/badge.svg)](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/ci.yml)
 [![Badge](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/badge.yml/badge.svg)](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/badge.yml)
@@ -146,7 +146,7 @@ All configuration is via environment variables. None are required for local use.
 Install from your local clone globally so the server is available in every project:
 
 ```bash
-claude mcp add --scope user mls -- uv run --directory /path/to/jk-mcp-usls python -m usls.server
+claude mcp add --scope user usls -- uv run --directory /path/to/jk-mcp-usls python -m usls.server
 ```
 
 Replace `/path/to/jk-mcp-usls` with the absolute path to your clone. Verify with `claude mcp list`.
@@ -156,9 +156,9 @@ Drop `--scope user` to register only for the current project, or commit a `.mcp.
 ```json
 {
   "mcpServers": {
-    "mls": {
+    "usls": {
       "command": "uv",
-      "args": ["run", "--directory", "/path/to/jk-mcp-usls", "python", "-m", "mls.server"]
+      "args": ["run", "--directory", "/path/to/jk-mcp-usls", "python", "-m", "usls.server"]
     }
   }
 }
@@ -177,12 +177,12 @@ Add the following to your Claude Desktop configuration file.
 ```json
 {
   "mcpServers": {
-    "mls": {
+    "usls": {
       "command": "uv",
       "args": [
         "run",
         "--directory", "/path/to/jk-mcp-usls",
-        "python", "-m", "mls.server"
+        "python", "-m", "usls.server"
       ]
     }
   }
@@ -243,7 +243,7 @@ All common workflows are `invoke` tasks. Run `uv run inv --list` to see everythi
 ### Project structure
 
 ```
-src/mls/
+src/usls/
 ├── server.py                     # entry point, transport selection, logging setup
 ├── adapters/
 │   ├── inbound/
