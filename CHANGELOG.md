@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.0 (2026-08-05)
+
+### Features
+
+- initial USL Super League MCP server scaffold (c41af53)
+
+### Bug Fixes
+
+- rename remaining bare 'mls' references to package name (b767535)
+
 ## 0.1.0 (Unreleased)
 
 Initial scaffold, adapted from `jk-mcp-mls` by dropping the two-conference
