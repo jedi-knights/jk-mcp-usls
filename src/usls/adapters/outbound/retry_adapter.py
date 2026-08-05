@@ -12,7 +12,7 @@ import asyncio
 import logging
 from collections.abc import Callable
 
-from ...domain.exceptions import USLSNotFoundError, UpstreamAPIError
+from ...domain.exceptions import UpstreamAPIError, USLSNotFoundError
 from ...domain.models import Match, MatchDetails, NewsArticle, Player, Standing, Team
 from ...ports.outbound import USLSAPIPort
 

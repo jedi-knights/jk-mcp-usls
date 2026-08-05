@@ -12,7 +12,7 @@ from pytest_mock import MockerFixture
 
 from usls.adapters.outbound.espn_adapter import ESPNAdapter
 from usls.adapters.outbound.parsers import _parse_match, _parse_standing, _parse_team
-from usls.domain.exceptions import USLSNotFoundError, UpstreamAPIError
+from usls.domain.exceptions import UpstreamAPIError, USLSNotFoundError
 
 # ---------------------------------------------------------------------------
 # Fixtures

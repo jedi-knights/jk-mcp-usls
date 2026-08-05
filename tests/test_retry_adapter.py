@@ -9,7 +9,7 @@ import pytest
 from pytest_mock import MockerFixture
 
 from usls.adapters.outbound.retry_adapter import RetryingAdapter
-from usls.domain.exceptions import USLSNotFoundError, UpstreamAPIError
+from usls.domain.exceptions import UpstreamAPIError, USLSNotFoundError
 from usls.domain.models import Team
 from usls.ports.outbound import USLSAPIPort
 

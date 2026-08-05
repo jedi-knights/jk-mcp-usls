@@ -13,7 +13,7 @@ from collections.abc import Awaitable, Callable
 
 from mcp.types import ToolAnnotations
 
-from ....domain.exceptions import USLSNotFoundError, UpstreamAPIError
+from ....domain.exceptions import UpstreamAPIError, USLSNotFoundError
 from ....ports.inbound import AuthorizationRequest, Authorizer
 
 logger = logging.getLogger(__name__)
