@@ -4,7 +4,7 @@ MCP server that gives Claude live access to USL Super League data — teams, mat
 
 [![CI](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/ci.yml/badge.svg)](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/ci.yml)
 [![Badge](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/badge.yml/badge.svg)](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/badge.yml)
-[![Coverage](https://img.shields.io/badge/Coverage-0%25-lightgrey)](https://jedi-knights.github.io/jk-mcp-usls/)
+[![Coverage](https://img.shields.io/badge/Coverage-93.5%25-brightgreen)](https://jedi-knights.github.io/jk-mcp-usls/)
 [![Evals](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/evals.yml/badge.svg)](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/evals.yml)
 [![Release](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/release.yml/badge.svg)](https://github.com/jedi-knights/jk-mcp-usls/actions/workflows/release.yml)
 [![Python](https://img.shields.io/badge/python-3.13-blue)](https://www.python.org/downloads/)
